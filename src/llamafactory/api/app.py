@@ -51,6 +51,8 @@ if is_uvicorn_available():
     import uvicorn
 
 
+import utils.transport
+import utils.session
 async def sweeper() -> None:
     while True:
         torch_gc()
